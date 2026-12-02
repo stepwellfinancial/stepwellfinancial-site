@@ -52,5 +52,6 @@
 .hub-list li { margin: 6px 0; }
 .hub-list a { display: inline-block; min-height: 32px; }
 
+.todo-text { outline: 2px dashed var(--err); }
 .alt { margin: 6px 0 0; }
 .alt p { margin: 4px 0; font-size: .95rem; }

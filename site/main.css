@@ -7,24 +7,25 @@
  * on the app's dark tokens (identity.md Colour table, dark column). The :root
  * block below overrides the shared colour tokens in styles.css for this site
  * only, so the calculator block also shows the dark column here (On-Brand
- * ruling, Vivian, 2026-10-29); the standalone calculator site is unchanged.
+ * ruling, 2026-10-29); the standalone calculator site is unchanged.
  * Every value below is the identity.md dark value; the series colours are
- * ledger/growth #3ccf8e, compare #fb923c and contrib #7f9a8c. Dark only: no
+ * ledger/growth #3ccf8e, compare #fb923c and contrib #9aa59e. Dark only: no
  * light theme ships, so the light lockup is not used. */
 :root {
-  --bg: #0f1412;          /* paper */
-  --panel: #171e1b;       /* panel */
-  --ink: #e8eeea;
-  --muted: #9aa8a0;
-  --line: #2a3530;
-  --field-line: #66766e;
+  --bg: #262625;          /* paper */
+  --panel: #333231;       /* panel */
+  --ink: #f5f1ea;
+  --muted: #b8b4ab;
+  --line: #444341;
+  --field-line: #8f8b83;
   --simple: #fb923c;      /* compare */
   --brand: #3ccf8e;       /* ledger */
   --brand-ink: #06140d;   /* on-ledger */
-  --contrib: #7f9a8c;
+  --contrib: #9aa59e;
   --interest: #3ccf8e;    /* growth */
   --err: #ff8a80;
-  --focus: #8ab4ff;
+  --focus: #f5f1ea;
+  --accent: #3ccf8e; --accent-hover: #5fdca6; --accent-ink: #06140d; --card: #333231; --raised: #3d3c3a;
   --glow-ledger: 0 0 0 1px rgba(60, 207, 142, .35), 0 0 24px rgba(60, 207, 142, .28);
   --logo-w: 172px;                    /* L1 lockup width (minimum 160) */
   --cs: calc(var(--logo-w) * .1222);  /* clear space: height of the capital S */
@@ -108,3 +109,38 @@
 .tool .key-put { background: repeating-linear-gradient(90deg, var(--contrib) 0 2px, transparent 2px 5px); }
 .guide .live-table { margin-top: 8px; }
 .guide table caption { text-align: left; color: var(--muted); font-size: .9rem; padding: 0 0 4px; caption-side: top; }
+
+/* Charcoal theme (25 Nov 2026): soft-glow charcoal ground, rounded cards. Green primary and stepped line,
+   orange only for the compare line; italic serif only on page h1 and section h2. */
+body { background: radial-gradient(ellipse 80% 50% at 50% 0, #484745 0, #262625 75%) no-repeat, #262625; background-attachment: fixed; }
+.site-header { background: transparent; }
+.launch { background: transparent; }
+.launch h1 { font-weight: 700; max-width: 18ch; }
+h1, .guide h2, .learn h2, .tool > h2, main .mf-section-head h2 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; }
+.launch h1 { font-weight: 600; }
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(12, 1fr); max-width: 980px; margin: 40px auto 0; text-align: left; }
+.card { grid-column: span 12; background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; }
+.card h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 600; color: var(--ink); }
+.card .tag { float: right; font-size: .75rem; color: var(--muted); }
+.card svg { width: 100%; height: auto; display: block; }
+.rows { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; }
+.rows dt { font-size: .75rem; color: var(--muted); }
+.rows dd { margin: 2px 0 0; font-size: 1.3rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.rows .key { color: var(--accent); }
+.bars { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.bars li { display: flex; justify-content: space-between; font-size: .85rem; border-radius: 8px; padding: 8px 10px; background: var(--raised); border-left: 4px solid var(--muted); }
+
+.mini { display: flex; justify-content: space-between; font-size: .9rem; padding: 8px 0; border-top: 1px solid var(--line); }
+.mini:first-of-type { border-top: 0; }
+@media (min-width: 760px) { .c-wide { grid-column: span 7; } .c-mid { grid-column: span 5; } .c-third { grid-column: span 4; } }
+@media (max-width: 480px) { .rows { gap: 4px; } .rows dd { font-size: 1.1rem; } }
+main .mf-section-head h2 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; letter-spacing: 0; }
+
+/* Shared files stay untouched (styles.css is hash-checked against the calculator site; money-flow.css ships byte for byte in the app).
+   Overrides for the main site only, in this file. */
+.btn { background: var(--accent); color: var(--accent-ink); }
+.btn:hover { background: var(--accent-hover); }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+main .mf { --mf-void: #262625; --mf-paper: #262625; --mf-panel: #333231; --mf-panel2: #3d3c3a; --mf-line: #444341; --mf-line-hi: #5a5954; --mf-ink: #f5f1ea; --mf-muted: #b8b4ab; --mf-tint: #34453c; --mf-contrib: #9aa59e; }
+main .mf-section { background: #262625; border-bottom: 1px solid #444341; }
+main .mf-section-head h2 { color: #f5f1ea; }

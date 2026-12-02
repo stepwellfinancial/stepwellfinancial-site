@@ -24,21 +24,21 @@
    mix donut (graphic only, each named in text). --glass-edge is the app's quieter edge, used for
    the wells inside the inputs card. */
 .ra {
-  --ink: #e8eeea; --muted: #9aa8a0; --paper: #0f1412; --panel: #171e1b;
+  --ink: #f5f1ea; --muted: #b8b4ab; --paper: #262625; --panel: #333231;
   --ledger: #3ccf8e; --on-ledger: #06140d; --compare: #fb923c;
-  --void: #0a0f0d; --glass: rgba(17, 25, 22, .80); --glass-hi: rgba(232, 238, 234, .05); --glass-edge: rgba(232, 238, 234, .08);
-  --panel-2: #17211d; --line: #2a3631; --ledger-tint: rgba(60, 207, 142, .12); --focus: #3ccf8e;
+  --void: #262625; --glass: rgba(51, 50, 49, .85); --glass-hi: rgba(245, 241, 234, .05); --glass-edge: rgba(245, 241, 234, .08);
+  --panel-2: #3d3c3a; --line: #444341; --ledger-tint: rgba(60, 207, 142, .12); --focus: #3ccf8e;
   --blur: 18px;
   --cat-cash: #5cc8c2; --cat-invest: #a993ff; --cat-property: #d4bf8e; --cat-other: #93a7b8;
   --iris-light: #cdbfff; --iris-deep: #7f68e6;
   --draw: #f0b36a; --withdraw: #4f79f5; --income: #f2c230; --alert: #ff8a80;
-  --aurora: radial-gradient(60% 50% at 18% 0%, rgba(60,207,142,.14), transparent 70%),
-            radial-gradient(45% 40% at 92% 8%, rgba(60,207,142,.08), transparent 70%);
+  --aurora: radial-gradient(60% 50% at 18% 0%, rgba(255,255,255,.07), transparent 70%),
+            radial-gradient(45% 40% at 92% 8%, rgba(255,255,255,.04), transparent 70%);
   --shadow: 0 1px 0 var(--glass-hi) inset, 0 12px 40px rgba(0,0,0,.45);
   --glow-ledger: 0 0 0 1px rgba(60,207,142,.35), 0 0 24px rgba(60,207,142,.28);
 }
-@media (prefers-contrast: more) { .ra { --glass: var(--panel); --ledger-tint: #163126; --line: var(--muted); --glass-edge: var(--muted); --aurora: none; } }
-@media (prefers-reduced-transparency: reduce) { .ra { --glass: var(--panel); --ledger-tint: #163126; --blur: 0px; } }
+@media (prefers-contrast: more) { .ra { --glass: var(--panel); --ledger-tint: #34453c; --line: var(--muted); --glass-edge: var(--muted); --aurora: none; } }
+@media (prefers-reduced-transparency: reduce) { .ra { --glass: var(--panel); --ledger-tint: #34453c; --blur: 0px; } }
 /* END app tokens */
 
 .ra {

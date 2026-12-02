@@ -6,15 +6,15 @@
 
 /* BEGIN tokens (the RMD page's names and values; the only place a colour literal may appear in this file) */
 .om-page {
-  --ink: #e8eeea; --muted: #9aa8a0; --paper: #0f1412; --panel: #171e1b; --ledger: #3ccf8e; --void: #0a0f0d;
-  --glass: rgba(17, 25, 22, .80); --glass-edge: rgba(232, 238, 234, .08); --glass-hi: rgba(232, 238, 234, .05);
-  --panel-2: #17211d; --line: #2a3631; --ledger-tint: rgba(60, 207, 142, .12); --focus: #3ccf8e;
+  --ink: #f5f1ea; --muted: #b8b4ab; --paper: #262625; --panel: #333231; --ledger: #3ccf8e; --void: #262625;
+  --glass: rgba(51, 50, 49, .85); --glass-edge: rgba(245, 241, 234, .08); --glass-hi: rgba(245, 241, 234, .05);
+  --panel-2: #3d3c3a; --line: #444341; --ledger-tint: rgba(60, 207, 142, .12); --focus: #3ccf8e;
   --blur: 18px; --glow-ledger: 0 0 0 1px rgba(60,207,142,.35), 0 0 24px rgba(60,207,142,.28);
-  --aurora: radial-gradient(60% 50% at 18% 0%, rgba(60,207,142,.14), transparent 70%), radial-gradient(45% 40% at 92% 8%, rgba(60,207,142,.08), transparent 70%);
+  --aurora: radial-gradient(60% 50% at 18% 0%, rgba(255,255,255,.07), transparent 70%), radial-gradient(45% 40% at 92% 8%, rgba(255,255,255,.04), transparent 70%);
   --shadow: 0 1px 0 var(--glass-hi) inset, 0 12px 40px rgba(0,0,0,.45);
   --t-xs: 13px; --t-s: 14px; --t-m: 16px; --t-l: 20px; --t-xl: 28px; --r-s: 10px; --r-m: 16px;
   --draw: #f0b36a;
-  --zone-p: rgba(232, 238, 234, .16); --zone-l: rgba(240, 179, 106, .26);
+  --zone-p: rgba(245, 241, 234, .16); --zone-l: rgba(240, 179, 106, .26);
 }
 @media (prefers-contrast: more) { .om-page { --glass: var(--panel); --line: var(--muted); --aurora: none; } }
 @media (prefers-reduced-transparency: reduce) { .om-page { --glass: var(--panel); --blur: 0px; } }
