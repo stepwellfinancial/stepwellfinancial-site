@@ -257,7 +257,7 @@
   function analyse(v, example) {
     var legs = v.legs, fee = v.fee, ex = E.extremes(legs, fee), be = E.breakEvens(legs, fee), net = E.netPremium(legs), cost = E.costToOpen(legs, fee),
       mR = E.tailSlope(legs).right, ks = E.kinks(legs), top = ks.length ? ks[ks.length - 1] : 0, tag = example ? 'example' : 'typed',
-      R = fmtMoney(Math.abs(mR) * 100), c1, c2, maxP, maxL, beMain, beText, beCard, netSentence, netCard, i, m = [], parts = [], wrong = [], hasLong = false, hasShort = false, hasShare = false, legTexts = [], out = {}, T0, nOpt = 0;
+      R = fmtMoney(Math.abs(mR) * 100), c1, c2, maxP, maxL, beMain, beText, beCard, netSentence, netCard, i, m = [], parts = [], wrong = [], hasLong = false, hasShort = false, hasShare = false, shortCall = false, shortPut = false, shareLong = false, shareShort = false, soldCalls = 0, boughtCalls = 0, longLots = 0, legTexts = [], out = {}, T0, nOpt = 0;
     c1 = 'No fixed top in this model: the total rises ' + R + ' for each $1.00 the price at expiry is above ' + fmtMoney(top) + ' per share.';   // C1
     c2 = 'No limit: the loss grows ' + R + ' for each $1.00 the price at expiry is above ' + fmtMoney(top) + ' per share.';                       // C2
     if (ex.maxProfit.unlimited) maxP = c1;
@@ -281,7 +281,7 @@
     if (cost.fees > 0) netSentence += ' before fees of ' + fmtMoney(cost.fees);
     for (i = 0; i < legs.length; i++) {
       legTexts.push(legSentence(legs[i], tag));
-      if (legs[i].type === 'share') hasShare = true; else { nOpt++; if (legs[i].side > 0) hasLong = true; else hasShort = true; }
+      if (legs[i].type === 'share') { hasShare = true; if (legs[i].side > 0) { shareLong = true; longLots += Number(legs[i].n); } else shareShort = true; } else { nOpt++; if (legs[i].side > 0) { hasLong = true; if (legs[i].type === 'call') boughtCalls += Number(legs[i].n); } else { hasShort = true; if (legs[i].type === 'call') { shortCall = true; soldCalls += Number(legs[i].n); } else shortPut = true; } }
     }
     if (net !== 0 || nOpt) parts.push('Options: ' + (net > 0 ? fmtMoney(net) + ' received' : (net < 0 ? fmtMoney(-net) + ' paid' : '$0.00')));
     if (cost.shares !== 0) parts.push('Shares: ' + fmtMoney(Math.abs(cost.shares)) + (cost.shares > 0 ? ' paid' : ' received'));
@@ -295,10 +295,15 @@
     if (ex.maxLoss.unlimited) wrong.push('The loss has no limit: it grows with every dollar the price at expiry ends above ' + fmtMoney(top) + '.');   // T7
     else if (!ex.maxLoss.noLoss) wrong.push('The Maximum loss card shows the most this position can lose at expiry. It happens if the price at expiry is ' + maxLossWhere(ex.maxLoss.where) + '.');   // no loss: not shown
     if (hasLong) wrong.push('The money paid for an option can all be lost if it ends with no value at expiry.');
-    if (hasShort) wrong.push('The seller of an option can lose far more than the money received for it. The seller of a call has no limit on the loss. The seller of a put can lose up to the strike less the premium, for each share.');   // S2
-    if (hasLong && hasShort && !hasShare) wrong.push('The long option limits the loss only up to its strike; the width between the strikes is the most the pair can pay out at expiry.');
-    if (hasShare) wrong.push('The shares can lose value too; the model counts the shares at the price typed as bought.');
-    wrong.push('This model shows expiry only. Before expiry, and with fees, taxes and gaps between real buy and sell prices, results differ. A seller can be assigned before expiry (early exercise), which means having to buy or sell the shares then, and a firm can require a seller to keep money set aside (margin). The model leaves all of these out.');   // S7
+    if (hasShort) {
+      wrong.push('On its own, selling an option can lose more than the money received for it, depending on the price.');   // S2
+      if (shortCall) wrong.push(soldCalls > boughtCalls + longLots ? 'A sold call beyond what the other legs cover has no limit on the loss: it grows as the price rises.' : 'A sold call has no limit on the loss by itself. Here the other legs you typed limit it, and only as typed. The Maximum loss card shows how much.');
+      if (shortPut) wrong.push('The seller of a put can lose up to the strike price minus the premium, for each share.');
+    }
+    if (hasLong && hasShort && !hasShare) wrong.push('A bought option offsets a sold option\'s loss only where it pays out: a bought call above its strike, a bought put below its strike. Whether one does depends on the legs you typed. What the whole position can lose is on the Maximum loss card, which says No limit when there is none.');
+    if (shareLong) wrong.push('The shares can lose value too; the model counts the shares at the price typed as bought.');
+    if (shareShort) wrong.push('On their own, sold (short) shares can lose more than the money received from selling them if the price rises; the model counts them at the price typed as sold. The Maximum loss card shows the position as typed.');
+    wrong.push('This model shows expiry only, so results before expiry can differ. It counts the fee per contract you enter. It leaves out fees to close the position or exercise it, taxes, dividends, and gaps between real buy and sell prices. A seller can be assigned before expiry (early exercise), which means having to buy or sell the shares then, and a firm can require a seller to keep money set aside (margin). The model leaves these out too.');   // S7
     out.wrong = wrong;
     out.cash = null;
     if (v.strategy === 'cashSecuredPut') {
