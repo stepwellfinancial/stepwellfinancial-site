@@ -290,7 +290,7 @@
     out.costParts = parts; out.costTotal = cost.paid > 0 ? fmtMoney(cost.paid) + ' paid, fees included' : (cost.paid < 0 ? fmtMoney(-cost.paid) + ' received, after fees' : '$0.00, fees included');
     out.legSentences = legTexts;
     out.box = 'In this model: ' + joinAnd(legTexts) + '. ' + netSentence + '. ' + summarySentence(ex, top, beText, example) + ' and leave out fees to close or exercise, taxes, dividends, early exercise, the cash a firm may require, and the value before expiry. ' +
-      'This describes the position as typed. It says nothing about where any price may go, and it is not advice to buy, sell or use any option.';
+      'This describes the position as typed. It says nothing about where any price may go.';
     // what can go wrong, in the spec's order
     if (ex.maxLoss.unlimited) wrong.push('The loss has no limit: it grows with every dollar the price at expiry ends above ' + fmtMoney(top) + '.');   // T7
     else if (!ex.maxLoss.noLoss) wrong.push('The Maximum loss card shows the most this position can lose at expiry. It happens if the price at expiry is ' + maxLossWhere(ex.maxLoss.where) + '.');   // no loss: not shown
