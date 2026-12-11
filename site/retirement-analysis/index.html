@@ -50,7 +50,7 @@
     <div class="brand-block"><a class="brand" href="/"><img src="/logo/lockup.svg" alt="Stepwell Financial" width="172" height="44"></a><span class="descriptor">Money education and free tools</span></div>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#calculators">Calculators</a></li>
+        <li><a href="/#calculators">Calculators</a></li>
         <li><a href="/compound-interest-formula/">Formula</a></li>
         <li><a href="/about/">About</a></li>
         <li><a class="nav-app" href="https://app.stepwellfinancial.com/">Open the app</a></li>
@@ -163,7 +163,6 @@
           <dl class="ra-figs" id="ra-figs"></dl>
           <p class="ra-body" id="ra-figs-note"></p>
         </div>
-        <p class="ra-small ra-edu-line">For education only, not financial advice.</p>
       </section>
 
       <dl class="ra-tiles" id="ra-tiles"></dl>
@@ -208,7 +207,6 @@
           <button type="button" class="ra-link" data-screen-go="profile">Open the planning profile</button>
         </div>
         <div class="ra-cards" id="ra-cards"></div>
-        <p class="ra-small ra-edu-line">For education only, not financial advice.</p>
       </section>
       </div>
     </div>
@@ -224,7 +222,6 @@
         <p class="ra-body" id="ra-ab-chart-sub"></p>
         <h3 class="ra-h3">Differences</h3>
         <div class="ra-table-wrap" tabindex="0" role="region" aria-label="Differences between Scenario A and Scenario B"><table id="ra-table-compare"></table></div>
-        <p class="ra-small">For education only, not financial advice.</p>
         <p class="ra-body">The difference column is B minus A, as a number. This page does not rank the two scenarios. Which suits a person depends on things it cannot see.</p>
         <p class="ra-body">Runs where the money lasted counts all 500 runs. Each count is approximate; see the range in each scenario's card below. Savings at retirement is the middle of all 500 runs' savings at that age, so it does not change with the outcome chosen. The other rows come from the one run each scenario shows for the chosen outcome, and the two scenarios can show different runs.</p>
       </section>
@@ -235,7 +232,6 @@
     </div>
 
     <div class="ra-card ra-disclaimer" id="ra-disclaimer">
-      <p class="ra-edu">For education only, not financial advice.</p>
       <p class="ra-disclaimer-body">Not investment, tax or retirement advice. Results come from 500 simulated runs of historical returns, <span id="ra-disclaimer-years">the years listed under Historical data used</span>, and the assumptions shown. These results are not predictions; real results will differ and can be worse. Past returns do not predict future returns. International stock returns before 1975 are Stepwell's own estimate; every series is listed under Historical data used.</p>
     </div>
 
@@ -290,7 +286,6 @@
         <p class="ra-body">Bonds here means the US 10-year Treasury bond only, not a mix of bonds. Cash means 3-month US Treasury bills. US large, mid-size and small company stocks are size groups of the whole listed US market, not any published index of large, mid-size or small companies.</p>
         <p class="ra-body">Each mix ranks its own 500 runs, so changing the mix can change which run is shown. In the below-average outcomes a mix with more stocks can end lower than one with fewer, mostly in plans that already run short; in other runs the reverse happens. The page does not use this to suggest a mix.</p>
         <div class="ra-table-wrap" tabindex="0" role="region" aria-label="The ten asset mixes"><table id="ra-table-mixes"></table></div>
-        <p class="ra-small">For education only, not financial advice.</p>
       </div>
     </details>
 
@@ -357,26 +352,29 @@
       </div>
     </form>
   </dialog>
+  <section class="next wrap" aria-labelledby="next-h">
+    <h2 id="next-h">Next steps</h2>
+    <ul class="next-list"><li><a href="/rmd-calculator/">RMD calculator</a> <span>See a required minimum distribution, year by year.</span></li><li><a href="/savings-calculator/">Savings calculator</a> <span>See how savings could grow at a fixed example APY.</span></li><li><a href="/compound-interest-calculator-with-inflation/">Compound interest calculator with inflation</a> <span>See a balance in today's dollars.</span></li></ul>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <nav class="footer-nav" aria-label="Footer">
       <div>
-        <p class="footer-head" id="calculators">Calculators</p>
-        <ul><li><a href="/compound-interest-calculator/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/">Rule of 72</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
+        <p class="footer-head" id="footer-calculators">Calculators</p>
+        <ul><li><a href="/compound-interest-calculator/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/">Rule of 72</a></li><li><a href="/rmd-calculator/">RMD</a></li><li><a href="/retirement-analysis/" aria-current="page">Retirement analysis</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Learn</p>
-        <ul><li><a href="/compound-interest-formula/">Compound interest formula</a></li></ul>
+        <ul><li><a href="/compound-interest-formula/">Compound interest formula</a></li><li><a href="/options-calculator/learn/">Options basics</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Site</p>
         <ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li></ul>
       </div>
     </nav>
-    <p>Money education and free tools. Not financial advice.</p>
-    <p>For education only, not financial advice.</p>
+    <p>Money education and free tools.</p>
     <p class="muted"><a href="/privacy/">No cookies, no tracking.</a> The analysis runs entirely in your browser.</p>
   </div>
 </footer>

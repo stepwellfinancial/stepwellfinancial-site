@@ -796,7 +796,7 @@
       for (i2 = 0; i2 < rows.length; i2++) { li = h('tr'); li.appendChild(h('td', '', rows[i2].price)); li.appendChild(h('td', '', rows[i2].total)); tb.appendChild(li); }
       $('om-table-cap').textContent = example ? 'Example numbers behind the graph' : 'Numbers behind the graph, from the numbers typed';
       $('om-box').textContent = ''; clear($('om-box'));
-      $('om-box').appendChild(h('p', '', a.box)); $('om-box').appendChild(h('p', 'om-w1', 'For education only, not financial advice.'));
+      $('om-box').appendChild(h('p', '', a.box));
       ul = $('om-wrong'); clear(ul);
       for (i2 = 0; i2 < a.wrong.length; i2++) ul.appendChild(h('li', '', a.wrong[i2]));
       setResults(true); $('om-boxes').hidden = false; $('om-empty').hidden = true;

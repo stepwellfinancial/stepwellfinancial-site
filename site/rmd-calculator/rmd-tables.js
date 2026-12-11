@@ -68,7 +68,7 @@
 
     MIN_BIRTH_YEAR: 1951,
 
-    EDUCATION_LINE: "For education only, not financial advice. This is not tax or legal advice either. Figures are from the IRS and Social Security sources listed below, for the tax year shown. Your own situation can differ; a tax professional or the plan administrator can confirm your number.",
+    EDUCATION_LINE: "This is not tax or legal advice. Figures are from the IRS and Social Security sources listed below, for the tax year shown. Your own situation can differ; a tax professional or the plan administrator can confirm your number.",
 
     SOURCES: [
       { figure: "Publication used", value: "2025 edition of Pub 590-B; its examples are for 2026 distributions", url: "https://www.irs.gov/publications/p590b", taxYear: "2025 pub, 2026 RMDs", retrieved: "2026-11-14", nextReview: "2027-01-15" },

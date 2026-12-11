@@ -50,7 +50,7 @@
     <div class="brand-block"><a class="brand" href="/"><img src="/logo/lockup.svg" alt="Stepwell Financial" width="172" height="44"></a><span class="descriptor">Money education and free tools</span></div>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#calculators">Calculators</a></li>
+        <li><a href="/#calculators">Calculators</a></li>
         <li><a href="/compound-interest-formula/">Formula</a></li>
         <li><a href="/about/">About</a></li>
         <li><a class="nav-app" href="https://app.stepwellfinancial.com/">Open the app</a></li>
@@ -115,7 +115,7 @@
         </div>
         <p class="result-text" id="res-zero" hidden>At 0% money never doubles.</p>
         <p class="muted" id="res-fix" hidden>Fix the highlighted field to see results.</p>
-        <p class="disclaimer">For education only, not financial advice. The rule of 72 is an estimate. The 6% starting rate is an example, and both answers assume a fixed rate every year. Actual returns vary and are not guaranteed.</p>
+        <p class="disclaimer">The rule of 72 is an estimate. The 6% starting rate is an example, and both answers assume a fixed rate every year. Actual returns vary and are not guaranteed.</p>
       </div>
     </div>
   </section>
@@ -129,7 +129,6 @@
     <p class="formula">years = ln 2 ÷ ln(1 + r)</p>
     <p>Here ln is the natural logarithm, a button on most scientific calculators. r is the rate as a decimal, so an example rate of 6% is 0.06. ln 2 is about 0.693147.</p>
     <p>At an example rate of 6%: ln 1.06 = 0.058269, and 0.693147 ÷ 0.058269 = <strong>11.90 years</strong>.</p>
-    <p class="muted">For education only, not financial advice.</p>
     <p>To see the full growth, year by year, use the <a href="https://thecompoundcalc.com/">compound interest calculator</a>. The <a href="/compound-interest-formula/">compound interest formula</a> page explains the math behind it.</p>
 
     <h2>How accurate it is</h2>
@@ -161,7 +160,6 @@
         </tbody>
       </table>
     </div>
-    <p class="muted">For education only, not financial advice.</p>
     <p><strong>Reading the table.</strong></p>
     <ul>
       <li><strong>Rule minus exact</strong> is the rule's figure minus the exact figure, both as shown. A positive number means the rule gives more years than the exact answer. A negative number means fewer.</li>
@@ -176,7 +174,7 @@
       <li><strong>70</strong> is close to 72 and divides evenly by 2, 5, 7 and 10.</li>
       <li><strong>69.3</strong> comes from ln 2, which is about 0.693. It matches continuous compounding, where interest is added all the time rather than once a year. So next to a yearly exact answer it looks less accurate than it is.</li>
     </ul>
-    <p><strong>Example at 6%:</strong> rule of 72, 12.00 years; rule of 70, 11.67 years; rule of 69.3, 11.55 years. The exact answer with yearly compounding is 11.90 years. With continuous compounding, the exact answer is ln 2 ÷ 0.06 = 11.55 years, the same as the rule of 69.3. For education only, not financial advice.</p>
+    <p><strong>Example at 6%:</strong> rule of 72, 12.00 years; rule of 70, 11.67 years; rule of 69.3, 11.55 years. The exact answer with yearly compounding is 11.90 years. With continuous compounding, the exact answer is ln 2 ÷ 0.06 = 11.55 years, the same as the rule of 69.3.</p>
     <p>How often interest is added changes the exact answer. To turn a rate that compounds monthly or daily into its yearly equivalent, try the <a href="/apy-calculator/">APY calculator</a>.</p>
 
     <h2>Using it backwards</h2>
@@ -193,7 +191,6 @@
       </table>
     </div>
     <p>The exact rate is 2<sup>1/years</sup> − 1. Over 1 year, an amount doubles only at 100% a year, so the rule's example rate of 72% is far off. The rule is meant for lower rates and longer times.</p>
-    <p class="muted">For education only, not financial advice.</p>
 
     <h2 id="how-it-works">How this calculator works</h2>
     <p><strong>The two formulas.</strong></p>
@@ -208,28 +205,31 @@
     <p><strong>"% off".</strong> The gap as a share of the exact doubling time, worked out before rounding, then rounded to 1 decimal place.</p>
     <p><strong>At 0%.</strong> An amount never doubles, so the calculator says so instead of showing a number.</p>
     <p>Everything runs in your browser, and nothing you type is sent to us.</p>
-    <p class="disclaimer">For education only, not financial advice. The rule of 72 is an estimate. The 6% starting rate is an example, and both answers assume a fixed rate every year. Actual returns vary and are not guaranteed.</p>
+    <p class="disclaimer">The rule of 72 is an estimate. The 6% starting rate is an example, and both answers assume a fixed rate every year. Actual returns vary and are not guaranteed.</p>
   </article>
+  <section class="next wrap" aria-labelledby="next-h">
+    <h2 id="next-h">Next steps</h2>
+    <ul class="next-list"><li><a href="/compound-interest-formula/">Compound interest formula</a> <span>The formula explained letter by letter.</span></li><li><a href="/compound-interest-calculator-with-inflation/">Compound interest calculator with inflation</a> <span>See a balance in today's dollars.</span></li><li><a href="/savings-calculator/">Savings calculator</a> <span>See how savings could grow at a fixed example APY.</span></li></ul>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <nav class="footer-nav" aria-label="Footer">
       <div>
-        <p class="footer-head" id="calculators">Calculators</p>
-        <ul><li><a href="https://thecompoundcalc.com/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/" aria-current="page">Rule of 72</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
+        <p class="footer-head" id="footer-calculators">Calculators</p>
+        <ul><li><a href="https://thecompoundcalc.com/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/" aria-current="page">Rule of 72</a></li><li><a href="/rmd-calculator/">RMD</a></li><li><a href="/retirement-analysis/">Retirement analysis</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Learn</p>
-        <ul><li><a href="/compound-interest-formula/">Compound interest formula</a></li></ul>
+        <ul><li><a href="/compound-interest-formula/">Compound interest formula</a></li><li><a href="/options-calculator/learn/">Options basics</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Site</p>
         <ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li></ul>
       </div>
     </nav>
-    <p>Money education and free tools. Not financial advice.</p>
-    <p>For education only, not financial advice.</p>
+    <p>Money education and free tools.</p>
     <p class="muted"><a href="/privacy/">No cookies, no tracking.</a> The calculator runs entirely in your browser.</p>
     <p class="muted">Last updated: <time datetime="2026-10-28">2026-10-28</time></p>
   </div>

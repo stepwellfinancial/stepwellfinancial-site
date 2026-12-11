@@ -15,6 +15,9 @@
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/main.css">
 <link rel="stylesheet" href="/options-calculator/learn/learn.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://stepwellfinancial.com/"},{"@type":"ListItem","position":2,"name":"Options calculator","item":"https://stepwellfinancial.com/options-calculator/"},{"@type":"ListItem","position":3,"name":"Learn","item":"https://stepwellfinancial.com/options-calculator/learn/"},{"@type":"ListItem","position":4,"name":"Long and short","item":"https://stepwellfinancial.com/options-calculator/learn/long-vs-short/"}]}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,7 +26,7 @@
     <div class="brand-block"><a class="brand" href="/"><img src="/logo/lockup.svg" alt="Stepwell Financial" width="172" height="44"></a><span class="descriptor">Money education and free tools</span></div>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#calculators">Calculators</a></li>
+        <li><a href="/#calculators">Calculators</a></li>
         <li><a href="/compound-interest-formula/">Formula</a></li>
         <li><a href="/about/">About</a></li>
         <li><a class="nav-app" href="https://app.stepwellfinancial.com/">Open the app</a></li>
@@ -34,7 +37,7 @@
 
 <main id="main">
   <nav class="breadcrumb wrap" aria-label="Breadcrumb">
-    <ol><li><a href="/">Home</a></li><li><a href="/options-calculator/">Option modeler</a></li><li><a href="/options-calculator/learn/">Learn</a></li><li aria-current="page">Long and short</li></ol>
+    <ol><li><a href="/">Home</a></li><li><a href="/options-calculator/">Options calculator</a></li><li><a href="/options-calculator/learn/">Learn</a></li><li aria-current="page">Long and short</li></ol>
   </nav>
 
   <article class="learn wrap">
@@ -44,7 +47,6 @@
     <h2>Four pictures with the arithmetic</h2>
     <div class="risk">
       <p>Options can lose all the money paid for them. Selling an option can lose far more than the money received for it, and some positions have no limit on the loss. Nothing here is advice to buy, sell or use any option.</p>
-      <p class="muted">For education only, not financial advice.</p>
     </div>
     <div class="exline"><p>Every price, strike and premium here is a made-up example until you type your own. A profit or loss here is arithmetic on the numbers shown. It does not show what any real option has done or would do.</p></div>
     <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="hatch-bg" width="8" height="8"/><line class="hatch-ln" x1="0" y1="0" x2="0" y2="8"/></pattern></defs></svg>
@@ -152,7 +154,6 @@
         <p>From $40.00 to $44.00 per share: a profit of $250.00 at every price.</p>
       </div>
     </figure>
-    <p class="muted">For education only, not financial advice.</p>
 
     <p class="tool-link"><a href="/options-calculator/option-modeler/">Open the option modeler</a></p>
 
@@ -164,14 +165,18 @@
       <p>This page sells nothing. Apart from other pages of this site and our own app, it links to nothing.</p>
     </section>
   </article>
+  <section class="next wrap" aria-labelledby="next-h">
+    <h2 id="next-h">Keep learning</h2>
+    <ul class="next-list"><li><a href="/options-calculator/learn/long-call/">Long call</a> <span>Payoff at expiry, with example numbers.</span></li><li><a href="/options-calculator/learn/short-call/">Short call</a> <span>Payoff at expiry, with example numbers.</span></li><li><a href="/options-calculator/learn/risk-of-options/">Risk of options</a> <span>What can be lost, and how.</span></li></ul>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <nav class="footer-nav" aria-label="Footer">
       <div>
-        <p class="footer-head" id="calculators">Calculators</p>
-        <ul><li><a href="/compound-interest-calculator/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/">Rule of 72</a></li><li><a href="/rmd-calculator/">RMD</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
+        <p class="footer-head" id="footer-calculators">Calculators</p>
+        <ul><li><a href="/compound-interest-calculator/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/">Rule of 72</a></li><li><a href="/rmd-calculator/">RMD</a></li><li><a href="/retirement-analysis/">Retirement analysis</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Learn</p>
@@ -182,8 +187,7 @@
         <ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li></ul>
       </div>
     </nav>
-    <p>Money education and free tools. Not financial advice.</p>
-    <p>For education only, not financial advice.</p>
+    <p>Money education and free tools.</p>
     <p class="muted"><a href="/privacy/">No cookies, no tracking.</a> The calculator runs entirely in your browser.</p>
     <p class="muted">Last updated: <time datetime="2026-11-17">2026-11-17</time></p>
   </div>

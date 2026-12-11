@@ -118,8 +118,6 @@
     oneTime: [{ key: "amount", label: "Amount", kind: "money" }, { key: "age", label: "At age", kind: "age" }]
   };
 
-  /* The approved line, word for word. Each use is its own element. */
-  var EDU_LINE = "For education only, not financial advice.";
   /* The example's mix. true: the example opens with TAM 6, labelled as the example's, and the mix
      is cleared as soon as any example input is edited, so it never carries over to the reader's
      own figures. false: the example opens with no mix at all and the analysis asks for one. */
@@ -409,8 +407,6 @@
     buildRows("oneTime", "One-time income", "A single amount in one year, such as the sale of a home.", "Add one-time income", forms[4]);
 
     forms.forEach(function (form, i) {
-      /* A section that shows a sum the page worked out carries the approved line as its own element. */
-      if (form.querySelector(".ra-mini")) el("p", "ra-small ra-edu-line", EDU_LINE, form);
       var foot = el("div", "ra-form-foot", null, form), b;
       if (i > 0) { b = el("button", "ra-btn", "Back", foot); b.type = "button"; b.addEventListener("click", function () { openPart(i - 1); focusForm(i - 1); }); }
       b = el("button", "ra-btn ra-btn-primary", i < forms.length - 1 ? "Continue" : "View the analysis", foot);
@@ -868,8 +864,6 @@
       var sc = state.inputs[x[0]];
       el("p", "ra-body", "Showing one run with " + condArt(state.cond) + " " + COND[state.cond] + " outcome, in today's dollars, using " + (x[0] === "A" ? mixTextGloss(sc.tam) : mixText(sc.tam)) + (sc.example && sc.tamExample ? ", the example's starting mix" : "") + ".", host);
       renderCards(el("div", "ra-cards", null, host), x[0], false);
-      /* Each column card ends with the approved line, as its own element and its last child. */
-      el("p", "ra-small ra-edu-line", EDU_LINE, host);
     });
   }
 

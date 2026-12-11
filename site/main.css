@@ -39,11 +39,19 @@
 .site-header .brand { display: block; padding: 0; line-height: 0; border-radius: 6px; }
 .site-header .brand img { display: block; width: var(--logo-w); height: auto; }
 
-/* Header nav and breadcrumb. All nav items are plain text links, "Open the app" too. */
+/* Header nav and breadcrumb. Nav items are plain text links; "Open the app" is a thin pill (Marlow, 10 Dec 2026). */
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; }
 .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; color: var(--ink); font-weight: 600; font-size: .95rem; text-decoration: none; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--brand); text-decoration: underline; }
 @media (max-width: 480px) { .site-nav ul { gap: 0 14px; } }
+.site-nav a.nav-app { padding: 0 16px; border: 1px solid var(--brand); border-radius: 999px; color: var(--brand); }
+.site-nav a.nav-app:hover { background: var(--brand); color: var(--brand-ink); text-decoration: none; }
+/* Narrow screens, no script: the nav takes its own full row under the logo and spreads out, and the
+   descriptor (also in the footer) steps aside so the header stays short. */
+@media (max-width: 600px) { .site-nav { width: 100%; } .site-nav ul { justify-content: space-between; } }
+@media (max-width: 480px) { .site-header .descriptor { display: none; } }
+/* Skip link: easy to see when it takes focus. */
+.skip:focus { color: var(--ink); border: 1px solid var(--brand); border-radius: 8px; min-height: 44px; display: inline-flex; align-items: center; }
 .breadcrumb ol { list-style: none; margin: 0; padding: 18px 0 0; display: flex; flex-wrap: wrap; gap: 4px; font-size: .9rem; color: var(--muted); }
 .breadcrumb li + li::before { content: "›"; content: "›" / ""; margin-right: 4px; }
 .guide code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1px 5px; overflow-wrap: anywhere; }
@@ -116,11 +124,11 @@ body { background: radial-gradient(ellipse 80% 50% at 50% 0, #484745 0, #262625 
 .site-header { background: transparent; }
 .launch { background: transparent; }
 .launch h1 { font-weight: 700; max-width: 18ch; }
-h1, .guide h2, .learn h2, .tool > h2, main .mf-section-head h2 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; }
+h1, .guide h2, .learn h2, .tool > h2, main .mf-section-head h2, main .mf-title { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; }
 .launch h1 { font-weight: 600; }
 .cards { display: grid; gap: 14px; grid-template-columns: repeat(12, 1fr); max-width: 980px; margin: 40px auto 0; text-align: left; }
 .card { grid-column: span 12; background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; }
-.card h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 600; color: var(--ink); }
+.card h3, .card .card-title { margin: 0 0 10px; font-size: 1rem; font-weight: 600; color: var(--ink); }
 .card .tag { float: right; font-size: .75rem; color: var(--muted); }
 .card svg { width: 100%; height: auto; display: block; }
 .rows { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; }
@@ -134,7 +142,9 @@ h1, .guide h2, .learn h2, .tool > h2, main .mf-section-head h2 { font-family: "I
 .mini:first-of-type { border-top: 0; }
 @media (min-width: 760px) { .c-wide { grid-column: span 7; } .c-mid { grid-column: span 5; } .c-third { grid-column: span 4; } }
 @media (max-width: 480px) { .rows { gap: 4px; } .rows dd { font-size: 1.1rem; } }
-main .mf-section-head h2 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; letter-spacing: 0; }
+main .mf-section-head h2, main .mf-title { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; letter-spacing: 0; }
+/* The "Every dollar, mapped." title sits under the section h2, so it is capped below it (specificity beats money-flow.css). */
+main .mf-title { font-size: clamp(24px, 3vw, 32px); }
 
 /* Shared files stay untouched (styles.css is hash-checked against the calculator site; money-flow.css ships byte for byte in the app).
    Overrides for the main site only, in this file. */
@@ -144,3 +154,21 @@ main .mf-section-head h2 { font-family: "Iowan Old Style", "Palatino Linotype", 
 main .mf { --mf-void: #262625; --mf-paper: #262625; --mf-panel: #333231; --mf-panel2: #3d3c3a; --mf-line: #444341; --mf-line-hi: #5a5954; --mf-ink: #f5f1ea; --mf-muted: #b8b4ab; --mf-tint: #34453c; --mf-contrib: #9aa59e; }
 main .mf-section { background: #262625; border-bottom: 1px solid #444341; }
 main .mf-section-head h2 { color: #f5f1ea; }
+
+/* Next-step cards at the end of calculator and learn pages. Outside the calculator block. */
+.next { padding-top: 8px; padding-bottom: 24px; }
+.next h2 { font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif; font-style: italic; font-weight: 500; font-size: 1.45rem; margin: 24px 0 12px; }
+.next-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.next-list li { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 16px 18px; }
+.next-list a { display: inline-block; font-weight: 600; padding: 4px 0; }
+.next-list span { display: block; color: var(--muted); font-size: .9rem; margin-top: 4px; }
+
+/* Print: a white page with dark text; the header, breadcrumb, footer lists, skip link and next-step cards are left out.
+   Only colour tokens are reset here, so the calculator block is not selected by any rule in this block. */
+@media print {
+  :root { --bg: #fff; --panel: #fff; --card: #fff; --raised: #fff; --ink: #000; --muted: #333; --line: #999; --field-line: #666; --focus: #000; --err: #b00020; color-scheme: light; }
+  body { background: #fff; color: #000; }
+  .skip, .site-header, .breadcrumb, .footer-nav, .next, .launch-art { display: none; }
+  .site-footer { border-top: 1px solid #999; }
+  a { color: #000; }
+}

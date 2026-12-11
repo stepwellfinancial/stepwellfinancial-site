@@ -50,7 +50,7 @@
     <div class="brand-block"><a class="brand" href="/"><img src="/logo/lockup.svg" alt="Stepwell Financial" width="172" height="44"></a><span class="descriptor">Money education and free tools</span></div>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#calculators">Calculators</a></li>
+        <li><a href="/#calculators">Calculators</a></li>
         <li><a href="/compound-interest-formula/">Formula</a></li>
         <li><a href="/about/">About</a></li>
         <li><a class="nav-app" href="https://app.stepwellfinancial.com/">Open the app</a></li>
@@ -105,7 +105,7 @@
         <p class="label" id="out-label">APY (effective annual rate)</p>
         <p class="big" id="out-main" aria-live="polite">5.12%</p>
         <p class="muted" id="out-precise">More precisely 5.1162%</p>
-        <p class="disclaimer">For education only, not financial advice. The 5% starting rate is an example. A bank's quoted APY can differ slightly from this result, because banks may use a different day count, crediting schedule or rounding. Check the APY in the account's own disclosures. Rates can change, and a loan's APR can include fees.</p>
+        <p class="disclaimer">The 5% starting rate is an example. A bank's quoted APY can differ slightly from this result, because banks may use a different day count, crediting schedule or rounding. Check the APY in the account's own disclosures. Rates can change, and a loan's APR can include fees.</p>
       </div>
     </div>
   </section>
@@ -125,7 +125,6 @@
         </tbody>
       </table>
     </div>
-    <p class="muted">For education only, not financial advice.</p>
     <p>The more often interest is added, the sooner it starts earning interest of its own. So the same example rate of 5% gives a slightly higher APY when it compounds daily than when it compounds once a year. Going the other way, a lower rate that compounds often can give the same APY as a higher rate that compounds once a year.</p>
 
     <h2>The APY formula</h2>
@@ -142,14 +141,12 @@
       <li><strong>Take away 1.</strong> 1.051162 − 1 = 0.051162, which is an example APY of <strong>5.12%</strong> (more precisely 5.1162%).</li>
     </ol>
     <p>In money: $10,000 left for one year at an example rate of 5%, compounded monthly, with nothing added, would grow to <strong>$10,511.62</strong>. Our <a href="https://thecompoundcalc.com/">compound interest calculator</a> gives the same figure for $10,000, $0 a month, an example rate of 5%, 1 year, compounded monthly.</p>
-    <p class="muted">For education only, not financial advice.</p>
     <p><strong>Continuous compounding.</strong> Adding interest more and more often has a limit, called continuous compounding. Its APY is:</p>
     <p class="formula">APY = e<sup>r</sup> − 1</p>
     <p>Here e is a mathematical constant, about 2.71828. For an example rate of 5%: e<sup>0.05</sup> − 1 = 0.051271, which is <strong>5.13%</strong> (more precisely 5.1271%).</p>
     <p><strong>Going backwards, from APY to a rate.</strong> The formula turns around:</p>
     <p class="formula">r = n × ((1 + APY)<sup>1/n</sup> − 1)</p>
     <p>For an example APY of 5% with monthly compounding: 1.05<sup>1/12</sup> − 1 = 0.004074 a month, and 12 × that monthly rate gives <strong>4.89%</strong> (more precisely 4.8889%). For continuous compounding, r = ln(1 + APY), where ln is the natural logarithm. For an example APY of 5% that gives <strong>4.88%</strong> (more precisely 4.8790%).</p>
-    <p class="muted">For education only, not financial advice.</p>
     <p>The <a href="/compound-interest-formula/">compound interest formula</a> page shows how the same pieces work over many years.</p>
 
     <h2>APY vs interest rate vs APR</h2>
@@ -165,37 +162,38 @@
     <p>Two accounts can quote the same interest rate and still pay different amounts, because they add interest at different times. APY puts both on the same yearly footing. For example, an example rate of 5% compounded quarterly has an APY of 5.09%. The same example rate compounded daily has an APY of 5.13%.</p>
     <p>APY assumes the rate stays the same for a year and the interest stays in the account. It does not show fees, balance requirements or rate changes.</p>
     <p>So APY is a useful starting point for a comparison. It is not the whole picture.</p>
-    <p class="muted">For education only, not financial advice.</p>
 
     <h2 id="how-it-works">How this calculator works</h2>
     <p>From an interest rate, the calculator works out APY = (1 + r/n)<sup>n</sup> − 1, with n = 1, 4, 12 or 365. Daily compounding uses 365 days a year. For continuous compounding it uses e<sup>r</sup> − 1. From an APY, it uses the reverse formulas shown above.</p>
     <p>The headline result is rounded to 2 decimal places, with halves rounded up. The line under it gives 4 decimal places, so you can see the detail behind the rounding.</p>
     <p>For annual, quarterly, monthly and daily compounding, the APY here matches one year of growth on our <a href="https://thecompoundcalc.com/">compound interest calculator</a>. Growing $10,000, with nothing added, by these APYs for 10 years gives the same balances that calculator shows for an example rate of 5%: $16,288.95 annually, $16,436.19 quarterly, $16,470.09 monthly and $16,486.65 daily. Its method is described in <a href="https://thecompoundcalc.com/#how-it-works">how that calculator works</a>.</p>
-    <p class="muted">For education only, not financial advice.</p>
     <p>A bank's own APY can differ slightly from this result. Banks may count days differently, add interest on a different schedule, or round differently. This calculator does not include fees, balance requirements or rate changes.</p>
     <p>Everything runs in your browser, and nothing you type is sent to us.</p>
-    <p class="disclaimer">For education only, not financial advice. The 5% starting rate is an example. A bank's quoted APY can differ slightly from this result, because banks may use a different day count, crediting schedule or rounding. Check the APY in the account's own disclosures. Rates can change, and a loan's APR can include fees.</p>
+    <p class="disclaimer">The 5% starting rate is an example. A bank's quoted APY can differ slightly from this result, because banks may use a different day count, crediting schedule or rounding. Check the APY in the account's own disclosures. Rates can change, and a loan's APR can include fees.</p>
   </article>
+  <section class="next wrap" aria-labelledby="next-h">
+    <h2 id="next-h">Next steps</h2>
+    <ul class="next-list"><li><a href="/savings-calculator/">Savings calculator</a> <span>See how savings could grow at a fixed example APY.</span></li><li><a href="/compound-interest-formula/">Compound interest formula</a> <span>The formula explained letter by letter.</span></li><li><a href="/rule-of-72-calculator/">Rule of 72 calculator</a> <span>Estimate how long money takes to double.</span></li></ul>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <nav class="footer-nav" aria-label="Footer">
       <div>
-        <p class="footer-head" id="calculators">Calculators</p>
-        <ul><li><a href="https://thecompoundcalc.com/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/" aria-current="page">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/">Rule of 72</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
+        <p class="footer-head" id="footer-calculators">Calculators</p>
+        <ul><li><a href="https://thecompoundcalc.com/">Compound interest</a></li><li><a href="/savings-calculator/">Savings</a></li><li><a href="/apy-calculator/" aria-current="page">APY</a></li><li><a href="/compound-interest-calculator-with-inflation/">With inflation</a></li><li><a href="/rule-of-72-calculator/">Rule of 72</a></li><li><a href="/rmd-calculator/">RMD</a></li><li><a href="/retirement-analysis/">Retirement analysis</a></li><li><a href="/options-calculator/option-modeler/">Option modeler</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Learn</p>
-        <ul><li><a href="/compound-interest-formula/">Compound interest formula</a></li></ul>
+        <ul><li><a href="/compound-interest-formula/">Compound interest formula</a></li><li><a href="/options-calculator/learn/">Options basics</a></li></ul>
       </div>
       <div>
         <p class="footer-head">Site</p>
         <ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li></ul>
       </div>
     </nav>
-    <p>Money education and free tools. Not financial advice.</p>
-    <p>For education only, not financial advice.</p>
+    <p>Money education and free tools.</p>
     <p class="muted"><a href="/privacy/">No cookies, no tracking.</a> The calculator runs entirely in your browser.</p>
     <p class="muted">Last updated: <time datetime="2026-10-28">2026-10-28</time></p>
   </div>

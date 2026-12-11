@@ -43,7 +43,7 @@ h2{margin:0 0 20px;font-size:clamp(40px,5.8vw,84px);line-height:1;letter-spacing
 .copy p{margin:0;max-width:27em;color:var(--sub);font-size:19px}.copy .risk{margin-top:16px;font-size:15px;color:var(--muted)}
 .idea{max-width:720px;margin:180px auto 0;padding:0 28px}.idea div{border:1.5px solid var(--line);border-radius:28px;padding:30px 34px;background:var(--panel)}.idea h3{margin:0 0 6px;font-size:23px}.idea p{margin:0;color:var(--sub);font-size:17px}
 footer{margin-top:170px;border-top:1px solid var(--line);padding:40px 28px 60px}.foot{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 60px}.foot .name{margin:0;font-size:20px;font-weight:700}.foot p{margin:6px 0 0;color:var(--muted);font-size:14px}.foot ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;color:var(--sub);font-size:16px}
-@media(max-width:860px){.nav ul{display:none}.hero{padding-top:56px}.stage{height:clamp(420px,128vw,640px);margin-top:36px}.big,.big.flip{grid-template-columns:1fr;padding-top:96px;gap:36px}.big.flip .vis{order:0}.idea{margin-top:110px}}
+@media(max-width:860px){.hero{padding-top:56px}.stage{height:clamp(420px,128vw,640px);margin-top:36px}.big,.big.flip{grid-template-columns:1fr;padding-top:96px;gap:36px}.big.flip .vis{order:0}.idea{margin-top:110px}}
 :root{--bg:#262625;--ink:#f5f1ea;--sub:#d2cec6;--muted:#b8b4ab;--line:#444341;
 --frame:#333231;--rim:rgba(255,255,255,.10);--dev-shadow:0 28px 50px -30px rgba(0,0,0,.7);
 --scr:#2e2d2c;--sink:#f5f1ea;--smuted:#b8b4ab;--card:transparent;--cedge:#444341;--cdash:#6a6862;--card-shadow:none;--accent2:#3dc08f;--seg:#3d3c3a;--on:#f5f1ea;--on-ink:#2e2d2c;--tabbg:#2e2d2c;--grid:#4a4944;
@@ -73,7 +73,7 @@ footer{margin-top:160px;border-top:1px solid var(--line);padding:36px 0 56px}.fo
 .nw{stroke:#3dc08f;stroke-width:2.4}.nw-glow{display:none}.line{stroke-width:2.6}
 .b-pr,.b-int,.b-cash,.b-inv,.b-prop,.b-neg{filter:none}
 .hatch{stroke-opacity:.7;stroke-width:1.2}
-@media(max-width:860px){.hero4,.sec,.idea4{grid-template-columns:1fr;gap:40px}.hero4{padding-top:56px}.hero4 .devbox,.sec .devbox,.sec.flip .devbox{justify-self:center;order:0;margin-bottom:0}.sec{margin-top:120px;padding-top:56px}.idea4{margin-top:120px}.nav ul{display:none}.nav .btn.sm{display:none}.dev{--z:.86!important}}
+@media(max-width:860px){.hero4,.sec,.idea4{grid-template-columns:1fr;gap:40px}.hero4{padding-top:56px}.hero4 .devbox,.sec .devbox,.sec.flip .devbox{justify-self:center;order:0;margin-bottom:0}.sec{margin-top:120px;padding-top:56px}.idea4{margin-top:120px}.dev{--z:.86!important}}
 
 .dev{--z:1}
 .app .n1{margin-top:6px;font-size:14px;color:var(--sink)}
@@ -87,3 +87,8 @@ footer{margin-top:160px;border-top:1px solid var(--line);padding:36px 0 56px}.fo
 /* Charcoal site theme (25 Nov): serif italic page and section headings, as the site. */
 h1,h2{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:0}
 .app h4{font-family:inherit;font-style:normal}
+
+/* Small screens (10 Dec 2026): the links stay, as a second row under the logo, and the pill stays too. Skip link added. */
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:40;background:#333231;color:#f5f1ea;padding:10px 14px;border-radius:8px}
+[id]{scroll-margin-top:80px}
+@media(max-width:860px){.nav{flex-wrap:wrap}.nav ul{order:3;width:100%;justify-content:space-between;gap:0 12px}.nav ul a{display:inline-flex;align-items:center;min-height:44px}}
