@@ -172,3 +172,16 @@ main .mf-section-head h2 { color: #f5f1ea; }
   .site-footer { border-top: 1px solid #999; }
   a { color: #000; }
 }
+
+/* 2026-12-12 SEO: teacher and parent home */
+.launch-btn-alt{background:transparent;color:inherit;border:2px solid var(--brand);box-shadow:none;margin-left:.5rem}
+.launch-sub{margin-top:.75rem;font-size:.95rem}
+.launch-sub a{color:inherit;text-decoration:underline}
+.shop,.faq{padding:2.5rem 1rem}
+.shop-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.shop-card{display:block;padding:1.25rem;border:1px solid #444341;border-radius:12px;text-decoration:none;color:inherit;min-height:44px}
+.shop-card strong{display:block;font-size:1.1rem;margin-bottom:.35rem}
+.shop-card:hover,.shop-card:focus-visible{border-color:currentColor}
+.faq h3{margin-top:1.25rem;font-size:1.05rem}
+@media (max-width:480px){.launch-btn-alt{margin-left:0;margin-top:.5rem}.launch-cta a{display:inline-block}}
+

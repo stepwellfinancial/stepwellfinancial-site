@@ -92,7 +92,7 @@
     salary: { part: 0, label: "Yearly salary", kind: "money", hint: "For your own reference. It does not change the results.", working: true },
     retireAge: { part: 1, label: "Retirement age", kind: "age", range: [50, 80, 1] },
     planAge: { part: 1, label: "Plan to age", kind: "age", range: [70, 110, 1], hint: "The analysis runs to the year you reach this age." },
-    taxRatePct: { part: 1, label: "Tax rate on tax-deferred withdrawals", kind: "pct", range: [0, 50, 1], hint: "One assumption that you type. Not tax advice.", longHint: true },
+    taxRatePct: { part: 1, label: "Tax rate on tax-deferred withdrawals", kind: "pct", range: [0, 50, 1], hint: "One assumption that you type.", longHint: true },
     essentialMonthly: { part: 2, label: "Essential expenses, a month", kind: "money", range: [0, 15000, 100] },
     nonEssentialMonthly: { part: 2, label: "Non-essential expenses, a month", kind: "money", range: [0, 15000, 100] },
     balDeferred: { part: 3, group: "Tax-deferred", label: "Balance today", kind: "money"},
